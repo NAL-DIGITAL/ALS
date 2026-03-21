@@ -336,6 +336,11 @@ bool AAlsCharacter::OnCalculateCamera_Implementation(float DeltaTime, FMinimalVi
 
 void AAlsCharacter::RefreshMeshProperties() const
 {
+	if (!IsValid(Settings) || !GetMesh() || !GetMesh()->GetAnimInstance())
+	{
+		return;
+	}
+
 	const auto bStandalone{IsNetMode(NM_Standalone)};
 	const auto bDedicatedServer{IsNetMode(NM_DedicatedServer)};
 	const auto bListenServer{IsNetMode(NM_ListenServer)};
@@ -514,6 +519,11 @@ void AAlsCharacter::SetLocomotionMode(const FGameplayTag& NewLocomotionMode)
 
 void AAlsCharacter::NotifyLocomotionModeChanged(const FGameplayTag& PreviousLocomotionMode)
 {
+	if (!IsValid(Settings))
+	{
+		return;
+	}
+
 	ApplyDesiredStance();
 
 	if (LocomotionMode == AlsLocomotionModeTags::Grounded &&
