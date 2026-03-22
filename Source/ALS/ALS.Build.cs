@@ -10,19 +10,19 @@ public class ALS : ModuleRules
 		// CppCompileWarningSettings.UnsafeTypeCastWarningLevel = WarningLevel.Warning;
 		CppCompileWarningSettings.NonInlinedGenCppWarningLevel = WarningLevel.Warning;
 
-		PublicDependencyModuleNames.AddRange([
+		PublicDependencyModuleNames.AddRange(new string[] {
 			"Core", "CoreUObject", "Engine", "GameplayTags", "AnimGraphRuntime", "RigVM", "ControlRig"
-		]);
+		});
 
-		PrivateDependencyModuleNames.AddRange([
+		PrivateDependencyModuleNames.AddRange(new string[] {
 			"EngineSettings", "NetCore", "PhysicsCore", "Niagara"
-		]);
+		});
 
 		if (target.Type == TargetRules.TargetType.Editor)
 		{
-			PrivateDependencyModuleNames.AddRange([
+			PrivateDependencyModuleNames.AddRange(new string[] {
 				"MessageLog"
-			]);
+			});
 		}
 
 		SetupIrisSupport(target);

@@ -10,12 +10,12 @@ public class ALSExtras : ModuleRules
 		// CppCompileWarningSettings.UnsafeTypeCastWarningLevel = WarningLevel.Warning;
 		CppCompileWarningSettings.NonInlinedGenCppWarningLevel = WarningLevel.Warning;
 
-		PublicDependencyModuleNames.AddRange([
+		PublicDependencyModuleNames.AddRange(new string[] {
 			"Core", "CoreUObject", "Engine", "AIModule", "ALS"
-		]);
+		});
 
-		PrivateDependencyModuleNames.AddRange([
+		PrivateDependencyModuleNames.AddRange(new string[] {
 			"EnhancedInput", "ALSCamera"
-		]);
+		});
 	}
 }

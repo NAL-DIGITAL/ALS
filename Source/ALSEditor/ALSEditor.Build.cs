@@ -10,19 +10,19 @@ public class ALSEditor : ModuleRules
 		// CppCompileWarningSettings.UnsafeTypeCastWarningLevel = WarningLevel.Warning;
 		CppCompileWarningSettings.NonInlinedGenCppWarningLevel = WarningLevel.Warning;
 
-		PublicDependencyModuleNames.AddRange([
+		PublicDependencyModuleNames.AddRange(new string[] {
 			"Core", "CoreUObject", "Engine", "AnimGraphRuntime", "AnimationModifiers", "AnimationBlueprintLibrary", "ALS"
-		]);
+		});
 
 		if (target.bBuildEditor)
 		{
-			PublicDependencyModuleNames.AddRange([
+			PublicDependencyModuleNames.AddRange(new string[] {
 				"AnimGraph"
-			]);
+			});
 
-			PrivateDependencyModuleNames.AddRange([
+			PrivateDependencyModuleNames.AddRange(new string[] {
 				"BlueprintGraph"
-			]);
+			});
 		}
 	}
 }
