@@ -3,7 +3,7 @@
 #include "Units/RigUnit.h"
 #include "AlsRigUnit_ApplyFootOffsetRotation.generated.h"
 
-USTRUCT(DisplayName = "Apply Foot Offset Rotation", Meta = (Category = "ALS", NodeColor = "0.0 0.36 1.0"))
+USTRUCT(DisplayName = "Apply Foot Offset Rotation", Meta = (Category = "ALS", NodeColor = "0.0 0.36 1.0", DocumentationPolicy = "None"))
 struct ALS_API FAlsRigUnit_ApplyFootOffsetRotation : public FRigUnitMutable
 {
 	GENERATED_BODY()

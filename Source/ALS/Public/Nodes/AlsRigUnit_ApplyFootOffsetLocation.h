@@ -4,7 +4,7 @@
 #include "Utility/AlsMath.h"
 #include "AlsRigUnit_ApplyFootOffsetLocation.generated.h"
 
-USTRUCT(DisplayName = "Apply Foot Offset Location", Meta = (Category = "ALS", NodeColor = "0.0 0.36 1.0"))
+USTRUCT(DisplayName = "Apply Foot Offset Location", Meta = (Category = "ALS", NodeColor = "0.0 0.36 1.0", DocumentationPolicy = "None"))
 struct ALS_API FAlsRigUnit_ApplyFootOffsetLocation : public FRigUnitMutable
 {
 	GENERATED_BODY()

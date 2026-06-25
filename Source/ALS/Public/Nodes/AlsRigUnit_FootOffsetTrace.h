@@ -3,7 +3,7 @@
 #include "Units/RigUnit.h"
 #include "AlsRigUnit_FootOffsetTrace.generated.h"
 
-USTRUCT(DisplayName = "Foot Offset Trace", Meta = (Category = "ALS", NodeColor = "0.2 0.4 1.0"))
+USTRUCT(DisplayName = "Foot Offset Trace", Meta = (Category = "ALS", NodeColor = "0.2 0.4 1.0", DocumentationPolicy = "None"))
 struct ALS_API FAlsRigUnit_FootOffsetTrace : public FRigUnit
 {
 	GENERATED_BODY()

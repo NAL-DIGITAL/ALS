@@ -6,7 +6,7 @@
 #include "Units/RigUnit.h"
 #include "AlsRigUnits.generated.h"
 
-USTRUCT(DisplayName = "Clamp 01", Meta = (Category = "ALS"))
+USTRUCT(DisplayName = "Clamp 01", Meta = (Category = "ALS", DocumentationPolicy = "None"))
 struct ALS_API FAlsRigVMFunction_Clamp01Float : public FRigVMFunction_MathFloatBase
 {
 	GENERATED_BODY()
@@ -23,7 +23,7 @@ public:
 	virtual void Execute() override;
 };
 
-USTRUCT(DisplayName = "Damper Exact (Vector)", Meta = (Category = "ALS"))
+USTRUCT(DisplayName = "Damper Exact (Vector)", Meta = (Category = "ALS", DocumentationPolicy = "None"))
 struct ALS_API FAlsRigVMFunction_DamperExactVector : public FRigVMFunction_SimBase
 {
 	GENERATED_BODY()
@@ -50,7 +50,7 @@ public:
 	virtual void Execute() override;
 };
 
-USTRUCT(DisplayName = "Damper Exact (Quaternion)", Meta = (Category = "ALS"))
+USTRUCT(DisplayName = "Damper Exact (Quaternion)", Meta = (Category = "ALS", DocumentationPolicy = "None"))
 struct ALS_API FAlsRigVMFunction_DamperExactQuaternion : public FRigVMFunction_SimBase
 {
 	GENERATED_BODY()
@@ -78,7 +78,7 @@ public:
 };
 
 // Calculates the projection location and direction of the perpendicular to AC through B.
-USTRUCT(DisplayName = "Calculate Pole Vector", Meta = (Category = "ALS", NodeColor = "0.05 0.25 0.05"))
+USTRUCT(DisplayName = "Calculate Pole Vector", Meta = (Category = "ALS", NodeColor = "0.05 0.25 0.05", DocumentationPolicy = "None"))
 struct ALS_API FAlsRigUnit_CalculatePoleVector : public FRigUnit
 {
 	GENERATED_BODY()
@@ -123,7 +123,7 @@ public:
 	virtual void Execute() override;
 };
 
-USTRUCT(DisplayName = "Is Game World", Meta = (Category = "ALS"))
+USTRUCT(DisplayName = "Is Game World", Meta = (Category = "ALS", DocumentationPolicy = "None"))
 struct ALS_API FAlsRigVMFunction_IsGameWorld : public FRigVMFunction_ControlFlowBase
 {
 	GENERATED_BODY()

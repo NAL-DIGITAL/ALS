@@ -3,7 +3,7 @@
 #include "Units/RigUnit.h"
 #include "AlsRigUnit_ChainLength.generated.h"
 
-USTRUCT(DisplayName = "Chain Length", Meta = (Category = "ALS", NodeColor = "0.05 0.25 0.05"))
+USTRUCT(DisplayName = "Chain Length", Meta = (Category = "ALS", NodeColor = "0.05 0.25 0.05", DocumentationPolicy = "None"))
 struct ALS_API FAlsRigUnit_ChainLength : public FRigUnit
 {
 	GENERATED_BODY()
