@@ -48,7 +48,7 @@ namespace AlsChainLengthRigUnit
 			{
 				for (const auto& ParentConstraint : MultiParentElement->ParentConstraints)
 				{
-					ParentElement = ParentConstraint.ParentElement;
+					ParentElement = const_cast<FRigTransformElement*>(ParentConstraint.GetParent());
 					ChainLength = CalculateChainLength(AncestorElement, ParentElement, Hierarchy, TransformType, VisitedElements);
 
 					if (ChainLength >= 0.0f)
