@@ -38,7 +38,7 @@ namespace AlsChainLengthRigUnit
 		const auto* SingleParentElement{Cast<FRigSingleParentElement>(DescendantElement)};
 		if (SingleParentElement != nullptr)
 		{
-			ParentElement = SingleParentElement->ParentElement;
+			ParentElement = const_cast<FRigTransformElement*>(SingleParentElement->GetParent());
 			ChainLength = CalculateChainLength(AncestorElement, ParentElement, Hierarchy, TransformType, VisitedElements);
 		}
 		else
@@ -46,7 +46,7 @@ namespace AlsChainLengthRigUnit
 			const auto* MultiParentElement{Cast<FRigMultiParentElement>(DescendantElement)};
 			if (MultiParentElement != nullptr)
 			{
-				for (const auto& ParentConstraint : MultiParentElement->ParentConstraints)
+				for (const auto& ParentConstraint : MultiParentElement->GetParentConstraintsTopology())
 				{
 					ParentElement = const_cast<FRigTransformElement*>(ParentConstraint.GetParent());
 					ChainLength = CalculateChainLength(AncestorElement, ParentElement, Hierarchy, TransformType, VisitedElements);
